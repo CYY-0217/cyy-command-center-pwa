@@ -1,9 +1,9 @@
-const VERSION="413e6bc22497b0c4";
+const VERSION="73cf707effd84f46";
 const SCOPE=new URL(self.registration.scope);
 const CACHE_PREFIX='cyy-pwa:'+SCOPE.pathname+':';
 const CACHE=CACHE_PREFIX+VERSION;
 const index=new URL('index.html',SCOPE).href;
-const assets=["assets/index-CaO-Vsp2.css","assets/index-MQvzzhnl.js","assets/中心标志_用户设计_v15-DaVh6AT7.png","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","register.js"].map(path=>new URL(path,SCOPE).href);
+const assets=["assets/index-CO68UZvG.js","assets/index-CaO-Vsp2.css","assets/中心标志_用户设计_v15-DaVh6AT7.png","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","register.js"].map(path=>new URL(path,SCOPE).href);
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(assets)));
 });
